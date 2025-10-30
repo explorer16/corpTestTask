@@ -31,7 +31,7 @@ class get_first_code extends Command
             'msg' => env('ENDPOINT_MESSAGE'),
             'url' => env('APP_URL') . '/endpoint'
         ])->json();
-logger($response);
+
         Cache::put('first_part_of_code', $response['part1']);
         $this->info('Первая часть кода получена ' . $response['part1']);
     }
