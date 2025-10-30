@@ -12,7 +12,7 @@ cd corpTestTask
 
 Поднимаем контейнеры
 ```bash
-docker compose up -d
+docker compose up -d --build
 ```
 
 Устанавливаем зависимости Laravel
